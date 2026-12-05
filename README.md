@@ -1,6 +1,6 @@
 # Passbolt Search — an electerm widget
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Search Passbolt entries from electerm and open SSH / FTP / Telnet / RDP sessions straight from the result.
 

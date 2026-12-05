@@ -1,6 +1,6 @@
 # Passbolt Search — electerm 自定义 widget
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 在 electerm 里搜索 Passbolt 条目，直接开 SSH / FTP / Telnet / RDP 连接。
 
